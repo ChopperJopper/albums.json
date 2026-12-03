@@ -51,6 +51,8 @@ async function search() {
   const tracks = await resultat.json();
 
   // Vis resultatområdet og ryd gamle resultater
+  if (searchInput.value.trim() !== text) return; 
+  
   searchResult.hidden = false;
   trackList.innerHTML = "";
 

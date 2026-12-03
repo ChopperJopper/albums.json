@@ -80,7 +80,7 @@ async function onGetTracks(request, response) {
                 from tracks 
                 where genre_id = $1
                 order by random()
-                limit 10
+                limit 50
         `, [genreId]);
         response.json(dbResult.rows);
  }
@@ -97,7 +97,7 @@ async function onGetTracks(request, response) {
         from    tracks
         where   title ilike $1
         order by title asc
-        limit 10
+        limit 50
     `, [`${search}%`]);
 
     response.json(dbResult.rows);
@@ -147,7 +147,7 @@ async function onGetTracksForGenre(request, response) {
         from     tracks
         where    genre_id = $1
         order by random()
-        limit 10
+        limit 50
     `, [genreId]);
     response.json(dbResult.rows);
 }

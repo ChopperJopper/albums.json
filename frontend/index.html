@@ -3,54 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nextrack</title>
+    <title>albums.json</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>Nextrack</h1>
+    <div id="main_background">
+        <h1>Albums.JSON</h1>
 
-    <div id="start_side" hidden>
-    </div>
+        <div id="start_side" hidden></div>
 
-    <div id="for_side" hidden> 
-        <div id="overste_div">
-            <button id="setting_but">
-                <img src="billeder/Screenshot from 2026-10-07 12-37-32.png">
-            </button>
-            <input id="search_bar" type="text" placeholder="Search for a song">
-            <button id="prof_but">
-                <img src="billeder/Screenshot from 2026-10-07 12-37-32.png">
-                <p>Profil</p>
-            </button>
+        <div id="for_side" hidden> 
+            <div id="overste_div">
+                <button id="setting_but">
+                    <img src="billeder/setting.png">
+                </button>
+                <input id="search_bar" type="text" placeholder="Search for a song">
+                <button id="prof_but">
+                    <img src="billeder/user.png">
+                </button>
+            </div>
+
+            <div id="main_div">
+                <div id="search_result" hidden>
+                    <ul id="track_list"></ul>
+                </div>
+                <img src="billeder/image.png" id ="spildende_sang">
+                <p id="sang_titel"></p>
+                <progress id="progress_bar" value="0" max="100"></progress>
+                <div id="player_buts">
+                    <button class="user_buts" id="shuffle_but">shuffle</button>
+                    <button class="user_buts" id="prev_but">prev</button>
+                    <button class="user_buts" id="play_but">play</button>
+                    <button class="user_buts" id="next_but">next</button>
+                    <button class="user_buts" id="like_but">like</button>
+                </div>
+            </div>
         </div>
 
-        <div id="main_div">
-            <div id="search_result" hidden>
-                <ul id="track_list"></ul>
-            </div>
-            <img src="billeder/Screenshot from 2026-10-07 12-37-32.png" id ="spildende_sang">
-            <p id="sang_titel"></p>
-            <progress id="progress_bar" value="0" max="100"></progress>
-            <div id="player_buts">
-                <button id="prev_but">prev</button>
-                <button id="play_but">play</button>
-                <button id="next_but">next</button>
-                <button id="shuffle_but">shuffle</button>
-                <button id="repeat_but">repeat</button>
-                <button id="like_but">like</button>
-            </div>
-        </div>
-    </div>
-
-    <div id="profil" hidden>
-        <div id="profil_buts" hidden></div>
-        <div id="liked_songs" hidden></div>
+        <div id="profil" hidden>
+            <div id="profil_buts" hidden></div>
+            <div id="liked_songs" hidden></div>
         
-        <button type="button" id="back_but">
-            <p>back_but</p>
-        </button>
+            <button type="button" id="back_but">
+                <p>back_but</p>
+            </button>
+        </div>
     </div>
-
     <script src="script.js"></script>
 </body>
 </html>
